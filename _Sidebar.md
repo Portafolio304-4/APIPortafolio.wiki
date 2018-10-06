@@ -1,7 +1,2 @@
-* Home
-* Region
-* GET Region
-* GET Lista de regiones
-* POST Region
-* PUT Region
-* DELETE Region  
+* [Home](https://github.com/Portafolio304-4/APIPortafolio/wiki)
+* [Region](https://github.com/Portafolio304-4/APIPortafolio/wiki/Region)
